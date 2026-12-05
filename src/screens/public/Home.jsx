@@ -630,7 +630,7 @@ export default function Home() {
       </section> */}
 
       <section
-        className="relative isolate overflow-visible lg:mb-28"
+        className="relative isolate overflow-visible lg:mb-48"
         aria-roledescription="carousel"
         aria-label="Featured"
         onMouseEnter={() => setPaused(true)}
@@ -736,11 +736,11 @@ export default function Home() {
 
               {sellBtn.enabled &&
                 (/^https:\/\//.test(sellBtnHref) ? (
-                  <a href={sellBtnHref} target="_blank" rel="noopener noreferrer" className="btn btn-lg btn-sun px-4 uppercase tracking-wide shadow-[0_10px_28px_-10px_rgba(248,208,0,0.75)] sm:px-6">
+                  <a href={sellBtnHref} target="_blank" rel="noopener noreferrer" className="btn btn-lg btn-sun px-4 capitalize tracking-wide shadow-[0_10px_28px_-10px_rgba(248,208,0,0.75)] sm:px-6">
                     <Tag className="h-[18px] w-[18px] max-[399px]:hidden" /> {sellBtn.label}
                   </a>
                 ) : (
-                  <Link to={sellBtnHref || sellHref} className="btn btn-lg btn-sun px-4 uppercase tracking-wide shadow-[0_10px_28px_-10px_rgba(248,208,0,0.75)] sm:px-6">
+                  <Link to={sellBtnHref || sellHref} className="btn btn-lg btn-sun px-4 capitalize tracking-wide shadow-[0_10px_28px_-10px_rgba(248,208,0,0.75)] sm:px-6">
                     <Tag className="h-[18px] w-[18px] max-[399px]:hidden" /> {sellBtn.label}
                   </Link>
                 ))}
@@ -777,7 +777,7 @@ export default function Home() {
         )}
 
         {/* Desktop search overlapping the banner */}
-        <div className="container-page absolute inset-x-0 bottom-0 z-10 hidden translate-y-1/2 lg:block">
+        <div className="container-page absolute inset-x-0 bottom-0 z-10 hidden translate-y-2/3 lg:block">
           <HeroSearch />
         </div>
       </section>

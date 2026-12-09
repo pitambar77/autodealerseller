@@ -622,7 +622,7 @@ export default function Home() {
       </section> */}
 
       <section
-        className="relative isolate overflow-visible lg:mb-28"
+        className="relative isolate overflow-visible lg:mb-48"
         aria-roledescription="carousel"
         aria-label={tx("Featured")}
         onMouseEnter={() => setPaused(true)}
@@ -767,7 +767,7 @@ export default function Home() {
         )}
 
         {/* Desktop search overlapping the banner */}
-        <div className="container-page absolute inset-x-0 bottom-0 z-10 hidden translate-y-1/2 lg:block">
+        <div className="container-page absolute inset-x-0 bottom-0 z-10 hidden translate-y-2/3 lg:block">
           <HeroSearch />
         </div>
       </section>
